@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+#title {
+  color: navy;
+}
+
+#container-button {
+  margin-top: 1.5em;
+  display: flex;
+  gap: 1em;
+  justify-content: center;  
+}
+
+#option-chosen {
+  font-size: 20px;
+  margin-top: 1em;
+}
+
+#container-cards {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
